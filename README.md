@@ -4,6 +4,13 @@
 
 A professional-grade automation framework for the programmatic auditing, security hardening, and lifecycle management of Dell PowerEdge (14G-16G) server ecosystems.
 
+---
+
+### **⚠️ Disclaimer**
+**This toolkit is provided for educational and administrative purposes only.** Automating security configurations or hardware management carries inherent risks. Always test scripts in a non-production environment before deployment. The authors are not responsible for any system downtime, data loss, or hardware issues resulting from the use of these tools.
+
+---
+
 ## Technical Objective
 This toolkit provides a standardized methodology for bridging the gap between physical hardware deployment and automated security engineering. It is engineered to operate in high-security, restricted, or air-gapped data centers where standard automation dependencies (e.g., external Python packages) are prohibited.
 
