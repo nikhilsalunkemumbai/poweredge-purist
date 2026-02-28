@@ -1,0 +1,16 @@
+# Hardening Policy: Baseline Definition
+# Targets: DELL PowerEdge 14G-16G
+
+compliance_baseline:
+  system_lockdown: "Enabled"
+  secure_boot: "Enabled"
+  tpm_2_0: "On"
+  min_password_score: 3
+  usb_port_control: "OnlyBackPortsOn"
+  nic_selection: "Dedicated"
+  snmp_agent: "Disabled"
+  tls_protocol: "TLS 1.2"
+
+enforcement_actions:
+  non_compliant: "stage_changes" # Actions: report_only, stage_changes, force_apply
+  reboot_strategy: "graceful"    # Strategy for BIOS changes
